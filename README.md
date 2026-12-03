@@ -86,5 +86,5 @@ Kellytix/
 ## Equipo de Desarrollo
 
 * **Daniel Seguanes** (`@Jesusdanielseg`)
-* **Santiago Fonseca**
-* **Carlos Acosta**
+* **Santiago Fonseca** (`@SAFB76`)
+* **Carlos Acosta** (`@Carlosaac23`)

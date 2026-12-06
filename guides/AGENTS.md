@@ -38,6 +38,8 @@ Do not duplicate or override the conventions defined in the skill. It is the sin
 
 Pull requests should explain the change and its motivation, list relevant validation commands and outcomes, link related issues when available, and include screenshots for UI changes or sample output/schema details for data changes.
 
+Whenever the user requests Git commits and there's a `.codex` folder, delegate the task to the committer subagent. Wait for it to finish and report the results.
+
 ## Data and Configuration
 
 Follow `GUIA_INICIALIZACION_BASE_DATOS.md` for local dataset setup. Keep downloaded CSV files, generated datasets, virtual environments, credentials, and the SQLite database out of commits. Never commit secrets; use local configuration for machine-specific settings.

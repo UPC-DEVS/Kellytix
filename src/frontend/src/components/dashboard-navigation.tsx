@@ -17,6 +17,10 @@ const navigation = [
   { label: 'Historial', mobileLabel: 'Historial', icon: History },
 ];
 
+const brandSymbol = (
+  <img src={`${import.meta.env.BASE_URL}favicon.png`} alt='' width={28} height={28} />
+);
+
 export function DashboardSidebar() {
   const { setOpenMobile } = useSidebar();
 
@@ -26,8 +30,9 @@ export function DashboardSidebar() {
         <a
           href='#dashboard'
           onClick={() => setOpenMobile(false)}
-          className='w-fit rounded-sm text-2xl font-bold tracking-tight text-primary focus-visible:outline-2 focus-visible:outline-ring'
+          className='flex w-fit items-center gap-2 rounded-sm text-2xl font-bold tracking-tight text-foreground focus-visible:outline-2 focus-visible:outline-ring'
         >
+          {brandSymbol}
           Kellytix
         </a>
       </SidebarHeader>
@@ -71,7 +76,10 @@ export function MobileHeader() {
 
   return (
     <header className='flex items-center justify-between px-4 pt-2 md:hidden'>
-      <span className='text-xl font-bold tracking-tight text-primary'>Kellytix</span>
+      <span className='flex items-center gap-2 text-xl font-bold tracking-tight text-foreground'>
+        {brandSymbol}
+        Kellytix
+      </span>
       <Button
         type='button'
         variant='ghost'
